@@ -1,7 +1,7 @@
 # Love_Smile
 Đây là code chạy trên Clion, nếu bạn chạy trên IDEA khác thì chỉ cần copy file main, nhớ cài cả SFML để chạy nhé
-Link tải Clion:https://www.jetbrains.com/clion/download/?section=windows
-Link tải SFML:https://www.sfml-dev.org/download/
+1. Link tải Clion:https://www.jetbrains.com/clion/download/?section=windows
+2. Link tải SFML:https://www.sfml-dev.org/download/
 ## Cách chạy
 1. Clone repo
 2. Mở repo với project Clion
