@@ -1,0 +1,30 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/Users/Admin/CLionProjects/Love&Smile/cmake-build-debug",
+	"dir-cur-src" : "C:/Users/Admin/CLionProjects/Love&Smile",
+	"dir-top-bld" : "C:/Users/Admin/CLionProjects/Love&Smile/cmake-build-debug",
+	"dir-top-src" : "C:/Users/Admin/CLionProjects/Love&Smile",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : 
+	[
+		"C:\\Users\\Admin\\Documents\\SFML-3.0.0\\include"
+	],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "C:/Users/Admin/CLionProjects/Love&Smile/cmake-build-debug/CMakeFiles/Love_Smile.dir",
+	"sources" : 
+	{
+		"CMakeFiles/Love_Smile.dir/main.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/Admin/CLionProjects/Love&Smile/main.cpp"
+		}
+	}
+}

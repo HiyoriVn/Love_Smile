@@ -1,0 +1,3 @@
+C:/Users/Admin/CLionProjects/Love&Smile/cmake-build-debug/CMakeFiles/Love_Smile.dir
+C:/Users/Admin/CLionProjects/Love&Smile/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Admin/CLionProjects/Love&Smile/cmake-build-debug/CMakeFiles/rebuild_cache.dir
