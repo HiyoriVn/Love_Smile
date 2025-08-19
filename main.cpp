@@ -389,7 +389,7 @@ constexpr uint8_t allFrames[NUM_FRAMES][FRAME_SIZE] = {
 int main()
 {
     sf::Music music;
-    if (!music.openFromFile("C:\\Users\\Admin\\CLionProjects\\Love&Smile\\cmake-build-debug\\Love and Smiles.MP3"))
+    if (!music.openFromFile("C:\\Users\\Admin\\CLionProjects\\Love&Smile\\cmake-build-debug\\Love and Smiles.MP3")) //Thay đổi đường dẫn lại
     {} else
     {
         music.setLooping(false);
